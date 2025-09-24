@@ -1,0 +1,14 @@
+D:\Web-Design\Dance 3.0\DanceApp\bin\Debug\net9.0\DanceApp.exe
+D:\Web-Design\Dance 3.0\DanceApp\bin\Debug\net9.0\DanceApp.deps.json
+D:\Web-Design\Dance 3.0\DanceApp\bin\Debug\net9.0\DanceApp.runtimeconfig.json
+D:\Web-Design\Dance 3.0\DanceApp\bin\Debug\net9.0\DanceApp.dll
+D:\Web-Design\Dance 3.0\DanceApp\bin\Debug\net9.0\DanceApp.pdb
+D:\Web-Design\Dance 3.0\DanceApp\obj\Debug\net9.0\DanceApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\Web-Design\Dance 3.0\DanceApp\obj\Debug\net9.0\DanceApp.AssemblyInfoInputs.cache
+D:\Web-Design\Dance 3.0\DanceApp\obj\Debug\net9.0\DanceApp.AssemblyInfo.cs
+D:\Web-Design\Dance 3.0\DanceApp\obj\Debug\net9.0\DanceApp.csproj.CoreCompileInputs.cache
+D:\Web-Design\Dance 3.0\DanceApp\obj\Debug\net9.0\DanceApp.dll
+D:\Web-Design\Dance 3.0\DanceApp\obj\Debug\net9.0\refint\DanceApp.dll
+D:\Web-Design\Dance 3.0\DanceApp\obj\Debug\net9.0\DanceApp.pdb
+D:\Web-Design\Dance 3.0\DanceApp\obj\Debug\net9.0\DanceApp.genruntimeconfig.cache
+D:\Web-Design\Dance 3.0\DanceApp\obj\Debug\net9.0\ref\DanceApp.dll
