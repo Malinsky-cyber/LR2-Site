@@ -12,3 +12,4 @@ D:\Web-Design\Dance 3.0\DanceApp\obj\Debug\net9.0\refint\DanceApp.dll
 D:\Web-Design\Dance 3.0\DanceApp\obj\Debug\net9.0\DanceApp.pdb
 D:\Web-Design\Dance 3.0\DanceApp\obj\Debug\net9.0\DanceApp.genruntimeconfig.cache
 D:\Web-Design\Dance 3.0\DanceApp\obj\Debug\net9.0\ref\DanceApp.dll
+D:\Web-Design\Dance 3.0\DanceApp\obj\Debug\net9.0\DanceApp.sourcelink.json
